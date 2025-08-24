@@ -6,9 +6,15 @@
 //
 
 import SwiftUI
+import OneSignalFramework
 
 @main
 struct onesignaltestApp: App {
+    init() {
+        // Инициализация OneSignal через конфигурационный класс
+        OneSignalConfig.shared.configure()
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()

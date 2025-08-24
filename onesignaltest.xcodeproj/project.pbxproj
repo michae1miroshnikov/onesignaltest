@@ -6,13 +6,33 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		49BAF3902E5B79D400083ABD /* OneSignalExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 49BAF38F2E5B79D400083ABD /* OneSignalExtension */; };
+		49BAF3922E5B79D400083ABD /* OneSignalFramework in Frameworks */ = {isa = PBXBuildFile; productRef = 49BAF3912E5B79D400083ABD /* OneSignalFramework */; };
+		49BAF3942E5B79D400083ABD /* OneSignalInAppMessages in Frameworks */ = {isa = PBXBuildFile; productRef = 49BAF3932E5B79D400083ABD /* OneSignalInAppMessages */; };
+		49BAF3962E5B79D400083ABD /* OneSignalLocation in Frameworks */ = {isa = PBXBuildFile; productRef = 49BAF3952E5B79D400083ABD /* OneSignalLocation */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		49BAF37D2E5B77AD00083ABD /* onesignaltest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = onesignaltest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		49BAF38D2E5B78A800083ABD /* Exceptions for "onesignaltest" folder in "onesignaltest" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 49BAF37C2E5B77AD00083ABD /* onesignaltest */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		49BAF37F2E5B77AD00083ABD /* onesignaltest */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				49BAF38D2E5B78A800083ABD /* Exceptions for "onesignaltest" folder in "onesignaltest" target */,
+			);
 			path = onesignaltest;
 			sourceTree = "<group>";
 		};
@@ -23,6 +43,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				49BAF3942E5B79D400083ABD /* OneSignalInAppMessages in Frameworks */,
+				49BAF3922E5B79D400083ABD /* OneSignalFramework in Frameworks */,
+				49BAF3962E5B79D400083ABD /* OneSignalLocation in Frameworks */,
+				49BAF3902E5B79D400083ABD /* OneSignalExtension in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +89,10 @@
 			);
 			name = onesignaltest;
 			packageProductDependencies = (
+				49BAF38F2E5B79D400083ABD /* OneSignalExtension */,
+				49BAF3912E5B79D400083ABD /* OneSignalFramework */,
+				49BAF3932E5B79D400083ABD /* OneSignalInAppMessages */,
+				49BAF3952E5B79D400083ABD /* OneSignalLocation */,
 			);
 			productName = onesignaltest;
 			productReference = 49BAF37D2E5B77AD00083ABD /* onesignaltest.app */;
@@ -94,6 +122,9 @@
 			);
 			mainGroup = 49BAF3742E5B77AD00083ABD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				49BAF38E2E5B79D400083ABD /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 49BAF37E2E5B77AD00083ABD /* Products */;
 			projectDirPath = "";
@@ -251,11 +282,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = onesignaltest/onesignaltest.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = QMD8BLY8VV;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = onesignaltest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -279,11 +312,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = onesignaltest/onesignaltest.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = QMD8BLY8VV;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = onesignaltest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -324,6 +359,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		49BAF38E2E5B79D400083ABD /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-iOS-SDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.2.14;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		49BAF38F2E5B79D400083ABD /* OneSignalExtension */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BAF38E2E5B79D400083ABD /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalExtension;
+		};
+		49BAF3912E5B79D400083ABD /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BAF38E2E5B79D400083ABD /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalFramework;
+		};
+		49BAF3932E5B79D400083ABD /* OneSignalInAppMessages */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BAF38E2E5B79D400083ABD /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalInAppMessages;
+		};
+		49BAF3952E5B79D400083ABD /* OneSignalLocation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 49BAF38E2E5B79D400083ABD /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalLocation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 49BAF3752E5B77AD00083ABD /* Project object */;
 }
